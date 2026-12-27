@@ -3,476 +3,1403 @@ const previews = {
   [
    "thumbs/1-1.webp",
    "黄眉",
-   "https://news.zhibo8.com/other/2024-10-02/66fcf4ff1bc61native.htm"
+   "https://news.zhibo8.com/other/2024-10-02/66fcf4ff1bc61native.htm",
+   "https://tu.duoduocdn.com/uploads/news/day_241002/202410021518086706.jpg",
+   "plates/1-1.webp"
   ],
   [
    "thumbs/1-2.webp",
    "红依",
-   "https://news.zhibo8.com/other/2024-10-02/66fcf4ff1bc61native.htm"
+   "https://news.zhibo8.com/other/2024-10-02/66fcf4ff1bc61native.htm",
+   "https://tu.duoduocdn.com/uploads/news/day_241002/202410021518131067.jpg",
+   "plates/1-2.webp"
   ],
   [
    "thumbs/1-3.webp",
    "水中小殿·场景稿",
-   "https://news.zhibo8.com/other/2024-10-02/66fcf4ff1bc61native.htm"
+   "https://news.zhibo8.com/other/2024-10-02/66fcf4ff1bc61native.htm",
+   "https://tu.duoduocdn.com/uploads/news/day_241002/202410021522439073.jpg",
+   "plates/1-3.webp"
   ]
  ],
  "Fenghua Zhong": [
   [
    "thumbs/2-1.webp",
    "黄眉大仙",
-   "https://www.artstation.com/artwork/rJlZ9J"
+   "https://www.artstation.com/artwork/rJlZ9J",
+   "https://cdnb.artstation.com/p/assets/images/images/061/343/511/large/fenghua-zhong-.jpg?1680571604",
+   "plates/2-1.webp"
   ],
   [
    "thumbs/2-2.webp",
    "白骨夫人",
-   "https://www.artstation.com/artwork/Za0lbZ"
+   "https://www.artstation.com/artwork/Za0lbZ",
+   "https://cdnb.artstation.com/p/assets/images/images/061/716/895/large/fenghua-zhong-.jpg?1681461665",
+   "plates/2-2.webp"
   ],
   [
    "thumbs/2-3.webp",
    "猴子借宝",
-   "https://www.artstation.com/artwork/elgRy3"
+   "https://www.artstation.com/artwork/elgRy3",
+   "https://cdna.artstation.com/p/assets/images/images/061/717/076/large/fenghua-zhong-.jpg?1681462077",
+   "plates/2-3.webp"
   ]
  ],
  "冯伟 · Feng Wei": [
   [
    "thumbs/3-1.webp",
    "杏仙·定稿",
-   "https://www.artstation.com/artwork/zx5582"
+   "https://www.artstation.com/artwork/zx5582",
+   "https://cdnb.artstation.com/p/assets/images/images/082/080/135/large/feng-wei-c12-asset.jpg?1732022734",
+   "plates/3-1.webp"
   ],
   [
    "thumbs/3-2.webp",
    "杏仙·人物线稿",
-   "https://www.artstation.com/artwork/zx5582"
+   "https://www.artstation.com/artwork/zx5582",
+   "https://cdna.artstation.com/p/assets/images/images/082/080/144/large/feng-wei-c12-asset.jpg?1732022752",
+   "plates/3-2.webp"
   ],
   [
    "thumbs/3-3.webp",
    "杏仙·过程稿",
-   "https://www.artstation.com/artwork/zx5582"
+   "https://www.artstation.com/artwork/zx5582",
+   "https://cdna.artstation.com/p/assets/images/images/082/080/230/large/feng-wei-c12-asset.jpg?1732022890",
+   "plates/3-3.webp"
   ]
  ],
  "Zhu Weiwei": [
   [
    "thumbs/4-1.webp",
    "观音禅院·殿内",
-   "https://www.artstation.com/artwork/3dbEem"
+   "https://www.artstation.com/artwork/3dbEem",
+   "https://cdnb.artstation.com/p/assets/covers/images/080/234/607/large/zhu-weiwei-zhu-weiwei-13.jpg?1727063312",
+   "plates/4-1.webp"
   ],
   [
    "thumbs/4-2.webp",
    "水井",
-   "https://www.artstation.com/artwork/NxarbP"
+   "https://www.artstation.com/artwork/NxarbP",
+   "https://cdnb.artstation.com/p/assets/images/images/031/770/589/large/-well.jpg?1604543650",
+   "plates/4-2.webp"
   ],
   [
    "thumbs/4-3.webp",
    "拴马桩",
-   "https://www.artstation.com/artwork/NxarbP"
+   "https://www.artstation.com/artwork/NxarbP",
+   "https://cdnb.artstation.com/p/assets/images/images/031/770/659/large/-horse-column02.jpg?1604543925",
+   "plates/4-3.webp"
   ]
  ],
  "Yilin Dong": [
   [
    "thumbs/5-1.webp",
    "雷音寺·山门",
-   "https://www.artstation.com/artwork/0l48J5"
+   "https://www.artstation.com/artwork/0l48J5",
+   "https://cdnb.artstation.com/p/assets/images/images/080/341/489/large/yilin-dong-1.jpg?1727304479",
+   "plates/5-1.webp"
   ],
   [
    "thumbs/5-2.webp",
    "山门拆解",
-   "https://www.artstation.com/artwork/0l48J5"
+   "https://www.artstation.com/artwork/0l48J5",
+   "https://cdnb.artstation.com/p/assets/images/images/080/341/467/large/yilin-dong-2.jpg?1727304431",
+   "plates/5-2.webp"
   ],
   [
    "thumbs/5-3.webp",
    "雷音寺·围墙",
-   "https://www.artstation.com/artwork/bgl3Ad"
+   "https://www.artstation.com/artwork/bgl3Ad",
+   "https://cdnb.artstation.com/p/assets/images/images/080/341/961/large/yilin-dong-3.jpg?1727306242",
+   "plates/5-3.webp"
   ]
  ],
  "胡睿": [
   [
    "thumbs/6-1.webp",
    "鹅鹅鹅·海报",
-   "https://www.ctdsb.net/c1742_202301/1618667.html"
+   "https://www.ctdsb.net/c1742_202301/1618667.html",
+   "https://ctdsb.clouddiffuse.xyz/1200X900_pub_cb20230101191029789092.jpg_39b7202029d741939ffbb43ac62ac174.jpg",
+   "plates/6-1.webp"
   ],
   [
    "thumbs/6-2.webp",
    "鹅鹅鹅·剧照",
-   "https://www.why.com.cn/wx/article/2023/01/03/16727312591142311517.html"
+   "https://www.why.com.cn/wx/article/2023/01/03/16727312591142311517.html",
+   "https://static.bjd.com.cn/dams-res/editing/image/202312/29/658eabacd5de908f072bd441.jpeg",
+   "plates/6-2.webp"
   ],
   [
    "thumbs/6-3.webp",
    "鹅鹅鹅·山色",
-   "https://xinwen.bjd.com.cn/content/s63c6b3e3e4b043bcce2bf0f7.html"
+   "https://xinwen.bjd.com.cn/content/s63c6b3e3e4b043bcce2bf0f7.html",
+   "https://static.bjd.com.cn/dams-res/editing/image/202312/29/658eabacd5de9bf2816349da.jpeg",
+   "plates/6-3.webp"
   ]
  ],
  "戴敦邦": [
   [
    "thumbs/7-1.webp",
    "宋江",
-   "https://news.sjtu.edu.cn/mtjj/20220306/167910.html"
+   "https://news.sjtu.edu.cn/mtjj/20220306/167910.html",
+   "https://news.sjtu.edu.cn/resource/upload/202203/20220306_185353_504.jpg",
+   "plates/7-1.webp"
   ],
   [
    "thumbs/7-2.webp",
    "水浒人物·一",
-   "https://news.sjtu.edu.cn/mtjj/20220306/167910.html"
+   "https://news.sjtu.edu.cn/mtjj/20220306/167910.html",
+   "https://news.sjtu.edu.cn/resource/upload/202203/20220306_185405_907.jpg",
+   "plates/7-2.webp"
   ],
   [
    "thumbs/7-3.webp",
    "水浒人物·二",
-   "https://news.sjtu.edu.cn/mtjj/20220306/167910.html"
+   "https://news.sjtu.edu.cn/mtjj/20220306/167910.html",
+   "https://news.sjtu.edu.cn/resource/upload/202203/20220306_185416_772.jpg",
+   "plates/7-3.webp"
   ]
  ],
  "刘承龙": [
   [
    "thumbs/8-1.webp",
    "影神图·一",
-   "https://caam.caa.edu.cn/info/1044/1264.htm"
+   "https://caam.caa.edu.cn/info/1044/1264.htm",
+   "https://caam.caa.edu.cn/virtual_attach_file.vsb?afc=WU4vHaMN7ZLRG4MgR6VLzUsLlUiM4fLfL4-ZMlQ2L474LRG0gihFp2hmCIa0MYyPMkyPL1h7UNVRMm-aoRUZLRTVL47DL7rkUNnkLNnRL4VFLNMknzvsUNMFLzvbol7JqjfTQ4Oeo4xxvDv0qIbtpYyPLRU8g47YMmUJqdMnx&oid=2143312532&tid=1044&nid=1264&e=.jpeg",
+   "plates/8-1.webp"
   ],
   [
    "thumbs/8-2.webp",
    "影神图·二",
-   "https://caam.caa.edu.cn/info/1044/1264.htm"
+   "https://caam.caa.edu.cn/info/1044/1264.htm",
+   "https://caam.caa.edu.cn/virtual_attach_file.vsb?afc=WMznHRnmrRo7l4LgRvbnlV2UNUZUzALfLm62M7CDUzMRUm90gihFp2hmCIa0LShkLSyiLSy8nml8Mmn2Uz6Vol-ZUlCPLlr2U4NsUzWRU8WFLmvinzr7MmTFLlUanl-JqjfTQ4Oeo4xxvDv0qIbtpYyPLRU8g47YMmUJqdMnx&oid=2143312532&tid=1044&nid=1264&e=.jpeg",
+   "plates/8-2.webp"
   ],
   [
    "thumbs/8-3.webp",
    "影神图·三",
-   "https://caam.caa.edu.cn/info/1044/1264.htm"
+   "https://caam.caa.edu.cn/info/1044/1264.htm",
+   "https://caam.caa.edu.cn/virtual_attach_file.vsb?afc=WoRlHanmGPU8U4MgmV2Mmf2L8V7MllLsnlQRU4UiUl7PnRC0gihFp2hmCIa0UYh2L1yaUYhRMln2M46Vn7UbU8MkLz7iL46fMm7sMmUbUz6FUlMRLlQRM4QFLmUaM4lJqjfTQ4Oeo4xxvDv0qIbtpYyPLRU8g47YMmUJqdMnx&oid=2143312532&tid=1044&nid=1264&e=.jpeg",
+   "plates/8-3.webp"
   ]
  ],
  "於水": [
   [
    "thumbs/9-1.webp",
    "小妖怪的夏天·林间",
-   "https://static.cdsb.com/micropub/Articles/202301/ce8d7c729181be53d59a8bd005ed4a4f.html"
+   "https://static.cdsb.com/micropub/Articles/202301/ce8d7c729181be53d59a8bd005ed4a4f.html",
+   "https://images.cdsb.com/Uploads/micropub_posts/image/20230104/1672824198667438.jpg-cdsb.onlycompress",
+   "plates/9-1.webp"
   ],
   [
    "thumbs/9-2.webp",
    "小妖怪的夏天·小猪妖",
-   "https://static.cdsb.com/micropub/Articles/202301/ce8d7c729181be53d59a8bd005ed4a4f.html"
+   "https://static.cdsb.com/micropub/Articles/202301/ce8d7c729181be53d59a8bd005ed4a4f.html",
+   "https://images.cdsb.com/Uploads/micropub_posts/image/20230104/1672825699547783.jpg-cdsb.onlycompress",
+   "plates/9-2.webp"
   ],
   [
    "thumbs/9-3.webp",
    "小妖怪的夏天·剧照",
-   "https://static.cdsb.com/micropub/Articles/202301/ce8d7c729181be53d59a8bd005ed4a4f.html"
+   "https://static.cdsb.com/micropub/Articles/202301/ce8d7c729181be53d59a8bd005ed4a4f.html",
+   "https://images.cdsb.com/Uploads/micropub_posts/image/20230104/1672826646384279.jpg-cdsb.onlycompress",
+   "plates/9-3.webp"
   ]
  ],
  "王怡新": [
   [
    "thumbs/10-1.webp",
    "盘中之谜·纸本",
-   "https://caam.caa.edu.cn/info/1044/1264.htm"
+   "https://caam.caa.edu.cn/info/1044/1264.htm",
+   "https://caam.caa.edu.cn/virtual_attach_file.vsb?afc=WU4NH4UN7PU4A2ngRNsMmnkU8n2L8lLbnzLDnR-8oRT7n7-0gihFp2hmCIa0U1h2USyaLkh7LlCanR78MmliL4nfUmVRozAVMmC4U4UYLmAFnRn2Lm7ZMmfFU4-4U1b/v2rjo4OeoDi4QYhXptQ0g47aMRU0Lz-DMkbw62M8c&oid=2143312532&tid=1044&nid=1264&e=.jpeg",
+   "plates/10-1.webp"
   ],
   [
    "thumbs/10-2.webp",
    "盘中之谜·绢本",
-   "https://caam.caa.edu.cn/info/1044/1264.htm"
+   "https://caam.caa.edu.cn/info/1044/1264.htm",
+   "https://caam.caa.edu.cn/virtual_attach_file.vsb?afc=WUmnHRU4LZLmGaMgNVRLm-sn7rRnRTL2nznkMN7sL7C4LRN0gihFp2hmCIa0n1h2nkhfLSyYLm6VMmv8oRGsMRnRMNWRnzn2MllDMRTVUlWFnzvZU4VfM4nFn7Q2USb/v2rjo4OeoDi4QYhXptQ0g47aMRU0Lz-DMkbw62M8c&oid=2143312532&tid=1044&nid=1264&e=.jpeg",
+   "plates/10-2.webp"
   ],
   [
    "thumbs/10-3.webp",
    "乌巢授经·配色",
-   "https://caam.caa.edu.cn/info/1044/1264.htm"
+   "https://caam.caa.edu.cn/info/1044/1264.htm",
+   "https://caam.caa.edu.cn/virtual_attach_file.vsb?afc=WU8nHVMNQRUznRngRviLm62nRLYLm7LPUm-bMmLanz-PUz90gihFp2hmCIa0LSyiMkyDU1hRM8lsMmLaLR7iMNrRUm9YUmM7nzfRMzQfnzMFMzVfMmUZLRnFnN7iUSb/v2rjo4OeoDi4QYhXptQ0g47aMRU0Lz-DMkbw62M8c&oid=2143312532&tid=1044&nid=1264&e=.jpeg",
+   "plates/10-3.webp"
   ]
  ],
  "满月猫": [
   [
    "thumbs/11-1.webp",
    "黑手道人",
-   "https://www.artstation.com/artwork/nJE9B6"
+   "https://www.artstation.com/artwork/nJE9B6",
+   "https://cdna.artstation.com/p/assets/images/images/079/914/184/large/-1.jpg?1726149490",
+   "plates/11-1.webp"
   ],
   [
    "thumbs/11-2.webp",
    "黑手道人·全身",
-   "https://www.artstation.com/artwork/nJE9B6"
+   "https://www.artstation.com/artwork/nJE9B6",
+   "https://cdna.artstation.com/p/assets/images/images/079/914/200/large/-4.jpg?1726149556",
+   "plates/11-2.webp"
   ],
   [
    "thumbs/11-3.webp",
    "金甲犀",
-   "https://www.artstation.com/artwork/3EqGLm"
+   "https://www.artstation.com/artwork/3EqGLm",
+   "https://cdnb.artstation.com/p/assets/images/images/079/912/091/large/-2.jpg?1726145331",
+   "plates/11-3.webp"
   ]
  ],
  "Joseph Liu": [
   [
    "thumbs/12-1.webp",
    "四姐·肖像",
-   "https://www.artstation.com/artwork/BkXzqm"
+   "https://www.artstation.com/artwork/BkXzqm",
+   "https://cdnb.artstation.com/p/assets/images/images/080/411/991/large/joseph-liu-portrait-02.jpg?1727490179",
+   "plates/12-1.webp"
   ],
   [
    "thumbs/12-2.webp",
    "四姐·全身",
-   "https://www.artstation.com/artwork/BkXzqm"
+   "https://www.artstation.com/artwork/BkXzqm",
+   "https://cdna.artstation.com/p/assets/images/images/080/412/006/large/joseph-liu-portrait-04.jpg?1727490224",
+   "plates/12-2.webp"
   ],
   [
    "thumbs/12-3.webp",
    "四姐·模型转面",
-   "https://www.artstation.com/artwork/BkXzqm"
+   "https://www.artstation.com/artwork/BkXzqm",
+   "https://cdnb.artstation.com/p/assets/images/images/080/411/193/large/joseph-liu-turntable-01.jpg?1727487002",
+   "plates/12-3.webp"
   ]
  ],
  "YuTian Li": [
   [
    "thumbs/13-1.webp",
    "MOJIN·古寺",
-   "https://www.artstation.com/artwork/Ze2NXZ"
+   "https://www.artstation.com/artwork/Ze2NXZ",
+   "https://cdnb.artstation.com/p/assets/covers/images/051/119/265/large/yutian-li-yutian-li-temple0-2.jpg?1656507284",
+   "plates/13-1.webp"
   ],
   [
    "thumbs/13-2.webp",
    "MOJIN·地下石窟",
-   "https://www.artstation.com/artwork/LeWdWR"
+   "https://www.artstation.com/artwork/LeWdWR",
+   "https://cdna.artstation.com/p/assets/covers/images/051/579/726/large/yutian-li-yutian-li-lvl2-logo-4.jpg?1657650988",
+   "plates/13-2.webp"
   ],
   [
    "thumbs/13-3.webp",
    "MOJIN·帝陵",
-   "https://www.artstation.com/artwork/ArRQwX"
+   "https://www.artstation.com/artwork/ArRQwX",
+   "https://cdnb.artstation.com/p/assets/covers/images/051/579/639/large/yutian-li-yutian-li-lvl3-logo-2.jpg?1657650822",
+   "plates/13-3.webp"
   ]
  ],
  "Yao Bangyang": [
   [
    "thumbs/14-1.webp",
    "女娲",
-   "https://www.artstation.com/artwork/L26B9w"
+   "https://www.artstation.com/artwork/L26B9w",
+   "https://cdnb.artstation.com/p/assets/images/images/023/238/227/large/yao-bangyang-11.jpg?1578555554",
+   "plates/14-1.webp"
   ],
   [
    "thumbs/14-2.webp",
    "山海经·Ling",
-   "https://www.artstation.com/artwork/6a6NKN"
+   "https://www.artstation.com/artwork/6a6NKN",
+   "https://cdnb.artstation.com/p/assets/images/images/023/456/187/large/yao-bangyang-010.jpg?1579258942",
+   "plates/14-2.webp"
   ],
   [
    "thumbs/14-3.webp",
    "山海经·Yingyu",
-   "https://www.artstation.com/artwork/nQ9NmO"
+   "https://www.artstation.com/artwork/nQ9NmO",
+   "https://cdnb.artstation.com/p/assets/images/images/023/211/513/large/yao-bangyang-009.jpg?1578476016",
+   "plates/14-3.webp"
   ]
  ],
  "Chen Xing": [
   [
    "thumbs/15-1.webp",
    "狴犴",
-   "https://www.artstation.com/artwork/eR5L2P"
+   "https://www.artstation.com/artwork/eR5L2P",
+   "https://cdna.artstation.com/p/assets/images/images/087/162/350/large/-final-logo.jpg?1745060560",
+   "plates/15-1.webp"
   ],
   [
    "thumbs/15-2.webp",
    "狴犴·造型",
-   "https://www.artstation.com/artwork/eR5L2P"
+   "https://www.artstation.com/artwork/eR5L2P",
+   "https://cdnb.artstation.com/p/assets/images/images/087/133/125/large/-1.jpg?1744976210",
+   "plates/15-2.webp"
   ],
   [
    "thumbs/15-3.webp",
    "狴犴·装备",
-   "https://www.artstation.com/artwork/eR5L2P"
+   "https://www.artstation.com/artwork/eR5L2P",
+   "https://cdnb.artstation.com/p/assets/images/images/087/133/141/large/-2.jpg?1744976273",
+   "plates/15-3.webp"
   ]
  ],
  "林魂": [
   [
    "thumbs/16-1.webp",
    "雾山五行·火",
-   "https://www.thepaper.cn/newsDetail_forward_9099912"
+   "https://www.thepaper.cn/newsDetail_forward_9099912",
+   "https://imagepphcloud.thepaper.cn/pph/image/87/703/426.jpg",
+   "plates/16-1.webp"
   ],
   [
    "thumbs/16-2.webp",
    "雾山五行·动作",
-   "https://www.thepaper.cn/newsDetail_forward_9099912"
+   "https://www.thepaper.cn/newsDetail_forward_9099912",
+   "https://imagepphcloud.thepaper.cn/pph/image/87/703/454.gif",
+   "plates/16-2.webp"
   ],
   [
    "thumbs/16-3.webp",
    "雾山五行·人物",
-   "https://www.thepaper.cn/newsDetail_forward_9099912"
+   "https://www.thepaper.cn/newsDetail_forward_9099912",
+   "https://imagepphcloud.thepaper.cn/pph/image/87/703/485.jpg",
+   "plates/16-3.webp"
   ]
  ],
  "寺田克也": [
   [
    "thumbs/17-1.webp",
    "大猿王·扉图",
-   "https://ultra.shueisha.co.jp/manga/manga-900/"
+   "https://ultra.shueisha.co.jp/manga/manga-900/",
+   "https://ultra.shueisha.co.jp/wp-content/uploads/2019/07/ee96dc470cfab42fe825761de63ccf90.jpg",
+   "plates/17-1.webp"
   ],
   [
    "thumbs/17-2.webp",
    "THIS·AND·THAT·线稿",
-   "https://prtimes.jp/main/html/rd/p/000001095.000012505.html"
+   "https://prtimes.jp/main/html/rd/p/000001095.000012505.html",
+   "https://prcdn.freetls.fastly.net/release_image/12505/1095/12505-1095-ff83aeb244d42a43c4436417e586510b-2000x1122.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
+   "plates/17-2.webp"
   ],
   [
    "thumbs/17-3.webp",
    "THIS·AND·THAT·选页",
-   "https://prtimes.jp/main/html/rd/p/000001095.000012505.html"
+   "https://prtimes.jp/main/html/rd/p/000001095.000012505.html",
+   "https://prcdn.freetls.fastly.net/release_image/12505/1095/12505-1095-7e34ba971137258da710062b23780ecd-2000x1122.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
+   "plates/17-3.webp"
   ]
  ],
  "月冈芳年": [
   [
    "thumbs/18-1.webp",
    "和汉百物语·选页一",
-   "https://www.ndl.go.jp/imagebank/theme/wakan100"
+   "https://www.ndl.go.jp/imagebank/theme/wakan100",
+   "https://dl.ndl.go.jp/api/iiif/1311798/R0000001/800,1140,2616,4016/,1500/0/default.jpg",
+   "plates/18-1.webp"
   ],
   [
    "thumbs/18-2.webp",
    "和汉百物语·选页二",
-   "https://www.ndl.go.jp/imagebank/theme/wakan100"
+   "https://www.ndl.go.jp/imagebank/theme/wakan100",
+   "https://dl.ndl.go.jp/api/iiif/1311795/R0000001/824,1140,2704,3992/,1500/0/default.jpg",
+   "plates/18-2.webp"
   ],
   [
    "thumbs/18-3.webp",
    "和汉百物语·选页三",
-   "https://www.ndl.go.jp/imagebank/theme/wakan100"
+   "https://www.ndl.go.jp/imagebank/theme/wakan100",
+   "https://dl.ndl.go.jp/api/iiif/1311794/R0000001/744,1188,2640,4008/,1500/0/default.jpg",
+   "plates/18-3.webp"
   ]
  ],
  "竹谷隆之": [
   [
    "thumbs/19-1.webp",
    "雷神",
-   "https://kaiyodo.co.jp/items/kt-project/kyd-ktex06/"
+   "https://kaiyodo.co.jp/items/kt-project/kyd-ktex06/",
+   "https://kaiyodo.co.jp/items/wp-content/uploads/sites/4/2017/07/4537807120236.01.png",
+   "plates/19-1.webp"
   ],
   [
    "thumbs/19-2.webp",
    "风神",
-   "https://kaiyodo.co.jp/items/kt-project/kyd-ktex04/"
+   "https://kaiyodo.co.jp/items/kt-project/kyd-ktex04/",
+   "https://kaiyodo.co.jp/items/wp-content/uploads/sites/4/2017/06/風神10.jpg",
+   "plates/19-2.webp"
   ],
   [
    "thumbs/19-3.webp",
    "风雷二神",
-   "https://kaiyodo.co.jp/items/kt-project/kyd-ktex04/"
+   "https://kaiyodo.co.jp/items/kt-project/kyd-ktex04/",
+   "https://kaiyodo.co.jp/items/wp-content/uploads/sites/4/2017/06/風神2.jpg",
+   "plates/19-3.webp"
   ]
  ],
  "游戏科学": [
   [
    "thumbs/20-1.webp",
    "黑神话·山林",
-   "https://store.steampowered.com/app/2358720/"
+   "https://store.steampowered.com/app/2358720/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_524a39da392ee83dde091033562bc719d46b5838.1920x1080.jpg",
+   "plates/20-1.webp"
   ],
   [
    "thumbs/20-2.webp",
    "黑神话·蛛网",
-   "https://store.steampowered.com/app/2358720/"
+   "https://store.steampowered.com/app/2358720/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_415397426d4c939ebb8a93ac66831f28ee7199be.1920x1080.jpg",
+   "plates/20-2.webp"
   ],
   [
    "thumbs/20-3.webp",
    "黑神话·雪地",
-   "https://store.steampowered.com/app/2358720/"
+   "https://store.steampowered.com/app/2358720/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_63477e8ce2c0582b81c6ed576377d78e692b5642.1920x1080.jpg",
+   "plates/20-3.webp"
   ]
  ],
  "灵泽科技 · Leenzee": [
   [
    "thumbs/21-1.webp",
    "明末·战斗",
-   "https://store.steampowered.com/app/2277560/"
+   "https://store.steampowered.com/app/2277560/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2277560/ss_181ddb23db2768c9b59b0a445a691215df43ccd2.1920x1080.jpg?t=1793288514",
+   "plates/21-1.webp"
   ],
   [
    "thumbs/21-2.webp",
    "明末·敌手",
-   "https://store.steampowered.com/app/2277560/"
+   "https://store.steampowered.com/app/2277560/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2277560/ss_290c13f61436b3d81a9d81fd941a54ab1e42a023.1920x1080.jpg?t=1793288514",
+   "plates/21-2.webp"
   ],
   [
    "thumbs/21-3.webp",
    "明末·山中",
-   "https://store.steampowered.com/app/2277560/"
+   "https://store.steampowered.com/app/2277560/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2277560/ss_8f4c2fbc16e9314b96d5da1061fdc7a71032acef.1920x1080.jpg?t=1793288514",
+   "plates/21-3.webp"
   ]
  ],
  "灵游坊 · S-GAME": [
   [
    "thumbs/22-1.webp",
    "影之刃零·对峙",
-   "https://store.steampowered.com/app/4115450/"
+   "https://store.steampowered.com/app/4115450/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4/ss_b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4.1920x1080.jpg",
+   "plates/22-1.webp"
   ],
   [
    "thumbs/22-2.webp",
    "影之刃零·古建",
-   "https://store.steampowered.com/app/4115450/"
+   "https://store.steampowered.com/app/4115450/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/b0e2a5cbc38c67ffa2264d4067a6dc26aff2d9c6/ss_b0e2a5cbc38c67ffa2264d4067a6dc26aff2d9c6.1920x1080.jpg",
+   "plates/22-2.webp"
   ],
   [
    "thumbs/22-3.webp",
    "影之刃零·火场",
-   "https://store.steampowered.com/app/4115450/"
+   "https://store.steampowered.com/app/4115450/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/f478e4ba5f5ba2e6c733be3a351c0b3e48af159d/ss_f478e4ba5f5ba2e6c733be3a351c0b3e48af159d.1920x1080.jpg",
+   "plates/22-3.webp"
   ]
  ],
  "上海美术电影制片厂": [
   [
    "thumbs/23-1.webp",
    "中国奇谭·合集",
-   "https://www.chinawriter.com.cn/n1/2023/0103/c419388-32598678.html"
+   "https://www.chinawriter.com.cn/n1/2023/0103/c419388-32598678.html",
+   "https://www.chinawriter.com.cn/NMediaFile/2023/0103/MAIN202301030856000098847943645.jpg",
+   "plates/23-1.webp"
   ],
   [
    "thumbs/23-2.webp",
    "小妖怪的夏天",
-   "https://www.why.com.cn/wx/article/2023/01/03/16727312591142311517.html"
+   "https://www.why.com.cn/wx/article/2023/01/03/16727312591142311517.html",
+   "https://ctdsb.clouddiffuse.xyz/1200X900_pub_cb20230101191028742090.jpg_ae02e61d272b4417a18db0385023354d.jpg",
+   "plates/23-2.webp"
   ],
   [
    "thumbs/23-3.webp",
    "鹅鹅鹅",
-   "https://xinwen.bjd.com.cn/content/s63c6b3e3e4b043bcce2bf0f7.html"
+   "https://xinwen.bjd.com.cn/content/s63c6b3e3e4b043bcce2bf0f7.html",
+   "https://static.bjd.com.cn/dams-res/editing/image/202312/29/658eabacd5de908f072bd440.jpeg",
+   "plates/23-3.webp"
   ]
  ],
  "六道无鱼": [
   [
    "thumbs/24-1.webp",
    "雾山五行·山色",
-   "https://www.thepaper.cn/newsDetail_forward_9099912"
+   "https://www.thepaper.cn/newsDetail_forward_9099912",
+   "https://imagepphcloud.thepaper.cn/pph/image/87/703/398.jpg",
+   "plates/24-1.webp"
   ],
   [
    "thumbs/24-2.webp",
    "雾山五行·远景",
-   "https://www.thepaper.cn/newsDetail_forward_9099912"
+   "https://www.thepaper.cn/newsDetail_forward_9099912",
+   "https://imagepphcloud.thepaper.cn/pph/image/87/703/430.gif",
+   "plates/24-2.webp"
   ],
   [
    "thumbs/24-3.webp",
    "雾山五行·人物",
-   "https://www.thepaper.cn/newsDetail_forward_9099912"
+   "https://www.thepaper.cn/newsDetail_forward_9099912",
+   "https://imagepphcloud.thepaper.cn/pph/image/87/703/422.jpg",
+   "plates/24-3.webp"
   ]
  ],
  "上海烛龙": [
   [
    "thumbs/25-1.webp",
    "古剑三·城镇",
-   "https://store.steampowered.com/app/994280/"
+   "https://store.steampowered.com/app/994280/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994280/ss_611937d87d07ffdd3a9ff42f75f1bab8a73f2ac8.1920x1080.jpg",
+   "plates/25-1.webp"
   ],
   [
    "thumbs/25-2.webp",
    "古剑三·暮色",
-   "https://store.steampowered.com/app/994280/"
+   "https://store.steampowered.com/app/994280/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994280/ss_165106596f3f24f5ca2ca9e17748a72c597dd9b6.1920x1080.jpg",
+   "plates/25-2.webp"
   ],
   [
    "thumbs/25-3.webp",
    "古剑三·雪原",
-   "https://store.steampowered.com/app/994280/"
+   "https://store.steampowered.com/app/994280/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/994280/ss_c13b734ecac0283e2d46d057437c7f8047b9cf57.1920x1080.jpg",
+   "plates/25-3.webp"
   ]
  ],
  "赤烛游戏": [
   [
    "thumbs/26-1.webp",
    "返校·山路",
-   "https://store.steampowered.com/app/555220/"
+   "https://store.steampowered.com/app/555220/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/555220/ss_12b49760815166f6b3bf96ed7addcf3db582a26b.1920x1080.jpg?t=1778126197",
+   "plates/26-1.webp"
   ],
   [
    "thumbs/26-2.webp",
    "返校·教室",
-   "https://store.steampowered.com/app/555220/"
+   "https://store.steampowered.com/app/555220/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/555220/ss_91cea56fcacd8c16c631f60eff7ae971fa39f710.1920x1080.jpg?t=1778126197",
+   "plates/26-2.webp"
   ],
   [
    "thumbs/26-3.webp",
    "九日·异境",
-   "https://store.steampowered.com/app/1809540/"
+   "https://store.steampowered.com/app/1809540/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/ss_514e766f27fcfccf375c85a842099d53e9542258.1920x1080.jpg",
+   "plates/26-3.webp"
   ]
  ],
  "BadMudStudio": [
   [
    "thumbs/27-1.webp",
    "暖雪·暗室",
-   "https://store.steampowered.com/app/1296830/"
+   "https://store.steampowered.com/app/1296830/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296830/ss_2ad98e945a95673ed45464a29d77043abd44ffd4.1920x1080.jpg",
+   "plates/27-1.webp"
   ],
   [
    "thumbs/27-2.webp",
    "暖雪·巨眼",
-   "https://store.steampowered.com/app/1296830/"
+   "https://store.steampowered.com/app/1296830/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296830/ss_39e3409df1fa0a54a716394ef1324e1b4cb3221b.1920x1080.jpg",
+   "plates/27-2.webp"
   ],
   [
    "thumbs/27-3.webp",
    "暖雪·战斗",
-   "https://store.steampowered.com/app/1296830/"
+   "https://store.steampowered.com/app/1296830/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296830/ss_6af10e4341979aaf994a5a71ad1c28d8ada83b52.1920x1080.jpg",
+   "plates/27-3.webp"
   ]
  ],
  "The Game Kitchen": [
   [
    "thumbs/28-1.webp",
    "渎神·人物",
-   "https://store.steampowered.com/app/774361/"
+   "https://store.steampowered.com/app/774361/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/ss_770720a3db9408ae7ae6625ba157bfb9195a3a68.1920x1080.jpg",
+   "plates/28-1.webp"
   ],
   [
    "thumbs/28-2.webp",
    "渎神·远山",
-   "https://store.steampowered.com/app/774361/"
+   "https://store.steampowered.com/app/774361/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/ss_bd57bcb1e9183cbea61339727a97bcc5206677b2.1920x1080.jpg",
+   "plates/28-2.webp"
   ],
   [
    "thumbs/28-3.webp",
    "渎神·造像",
-   "https://store.steampowered.com/app/774361/"
+   "https://store.steampowered.com/app/774361/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/ss_933510ac0fd13c6bd4ecc4c187e0506d520f2e70.1920x1080.jpg",
+   "plates/28-3.webp"
+  ]
+ ],
+ "徐天华 · Xu Tianhua": [
+  [
+   "thumbs/29-1.webp",
+   "殷郊与闻仲",
+   "https://www.artstation.com/artwork/qeK2Qe",
+   "https://cdna.artstation.com/p/assets/images/images/067/295/198/large/xu-tianhua-.jpg?1695044436",
+   "plates/29-1.webp"
+  ],
+  [
+   "thumbs/29-2.webp",
+   "昆仑",
+   "https://www.artstation.com/artwork/NyB1yJ",
+   "https://cdna.artstation.com/p/assets/images/images/067/191/030/large/xu-tianhua-kunlunb.jpg?1694762938",
+   "plates/29-2.webp"
+  ],
+  [
+   "thumbs/29-3.webp",
+   "封神第一部·关键画面",
+   "https://www.artstation.com/artwork/39BWeA",
+   "https://cdna.artstation.com/p/assets/images/images/066/641/218/large/xu-tianhua-3.jpg?1693404567",
+   "plates/29-3.webp"
+  ]
+ ],
+ "Tooth Wu": [
+  [
+   "thumbs/30-1.webp",
+   "Ghost Merchant",
+   "https://www.artstation.com/artwork/x3R564",
+   "https://cdna.artstation.com/p/assets/images/images/091/647/306/large/tooth-wu-f45.jpg?1757441379",
+   "plates/30-1.webp"
+  ],
+  [
+   "thumbs/30-2.webp",
+   "Monk of Poison",
+   "https://www.artstation.com/artwork/eglvYw",
+   "https://cdnb.artstation.com/p/assets/images/images/102/437/713/large/tooth-wu-f1.jpg?1789519294",
+   "plates/30-2.webp"
+  ],
+  [
+   "thumbs/30-3.webp",
+   "Black Lion Mask",
+   "https://www.artstation.com/artwork/dyQ9xw",
+   "https://cdna.artstation.com/p/assets/images/images/082/108/404/large/tooth-wu-2111.jpg?1732181900",
+   "plates/30-3.webp"
+  ]
+ ],
+ "Xin Shen": [
+  [
+   "thumbs/31-1.webp",
+   "难得好皮囊",
+   "https://www.artstation.com/artwork/wrZYbO",
+   "https://cdnb.artstation.com/p/assets/images/images/083/252/517/large/xin-shen-.jpg?1735321146",
+   "plates/31-1.webp"
+  ],
+  [
+   "thumbs/31-2.webp",
+   "悟空·无神之地",
+   "https://www.artstation.com/artwork/RKz1kO",
+   "https://cdna.artstation.com/p/assets/images/images/082/901/470/large/xin-shen-.jpg?1734239138",
+   "plates/31-2.webp"
+  ],
+  [
+   "thumbs/31-3.webp",
+   "山海经·水墨之二十九",
+   "https://www.artstation.com/artwork/bgryDm",
+   "https://cdna.artstation.com/p/assets/images/images/082/851/316/large/xin-shen-17.jpg?1734073780",
+   "plates/31-3.webp"
+  ]
+ ],
+ "yandantan": [
+  [
+   "thumbs/32-1.webp",
+   "石僧",
+   "https://www.artstation.com/artwork/2qJBae",
+   "https://cdna.artstation.com/p/assets/images/images/056/627/426/large/gj-tanyd-06.jpg?1669728182",
+   "plates/32-1.webp"
+  ],
+  [
+   "thumbs/32-2.webp",
+   "白泽",
+   "https://www.artstation.com/artwork/2qlWWx",
+   "https://cdna.artstation.com/p/assets/images/images/042/836/416/large/-9.jpg?1635561545",
+   "plates/32-2.webp"
+  ],
+  [
+   "thumbs/32-3.webp",
+   "玃如",
+   "https://www.artstation.com/artwork/B3ovkA",
+   "https://cdnb.artstation.com/p/assets/covers/images/042/836/065/large/-08.jpg?1635559646",
+   "plates/32-3.webp"
+  ]
+ ],
+ "苗锟": [
+  [
+   "thumbs/33-1.webp",
+   "聊斋异闻录·一",
+   "https://www.artstation.com/artwork/Dxgnqn",
+   "https://cdna.artstation.com/p/assets/images/images/026/327/820/large/-4a673570-548e-414f-8032-41102c763cb0.jpg?1588490924",
+   "plates/33-1.webp"
+  ],
+  [
+   "thumbs/33-2.webp",
+   "聊斋异闻录·二",
+   "https://www.artstation.com/artwork/oOa9YB",
+   "https://cdnb.artstation.com/p/assets/covers/images/026/038/713/large/-c5ddeff4-5960-4f01-b9b6-68d5ff3d0155.jpg?1587689796",
+   "plates/33-2.webp"
+  ],
+  [
+   "thumbs/33-3.webp",
+   "聊斋异闻录·三",
+   "https://www.artstation.com/artwork/lVBAkk",
+   "https://cdna.artstation.com/p/assets/images/images/025/952/388/large/-a7036dbe-ff67-472a-bedd-07abf800fb38.jpg?1587437768",
+   "plates/33-3.webp"
+  ]
+ ],
+ "Yaning Li": [
+  [
+   "thumbs/34-1.webp",
+   "青陵台",
+   "https://www.artstation.com/artwork/O3wPWk",
+   "https://cdna.artstation.com/p/assets/covers/images/105/107/264/large/shuke-shuke-13334.jpg?1798126116",
+   "plates/34-1.webp"
+  ],
+  [
+   "thumbs/34-2.webp",
+   "群山神庙 3",
+   "https://www.artstation.com/artwork/8eNGGn",
+   "https://cdnb.artstation.com/p/assets/covers/images/037/642/015/large/yaning-li-yaning-li-2.jpg?1620915512",
+   "plates/34-2.webp"
+  ],
+  [
+   "thumbs/34-3.webp",
+   "群山神庙",
+   "https://www.artstation.com/artwork/ykxbNn",
+   "https://cdna.artstation.com/p/assets/covers/images/035/337/414/large/yaning-li-yaning-li-2.jpg?1614708423",
+   "plates/34-3.webp"
+  ]
+ ],
+ "枕鹤": [
+  [
+   "thumbs/35-1.webp",
+   "小雷音寺",
+   "https://www.artstation.com/artwork/RKYgkv",
+   "https://cdna.artstation.com/p/assets/images/images/079/098/342/large/-snow9logo.jpg?1723983245",
+   "plates/35-1.webp"
+  ],
+  [
+   "thumbs/35-2.webp",
+   "黄风岭",
+   "https://www.artstation.com/artwork/Ge3e4d",
+   "https://cdnb.artstation.com/p/assets/images/images/070/758/617/large/-hfl32.jpg?1703410489",
+   "plates/35-2.webp"
+  ],
+  [
+   "thumbs/35-3.webp",
+   "灵虚寺",
+   "https://www.artstation.com/artwork/XgNYaa",
+   "https://cdna.artstation.com/p/assets/images/images/065/296/758/large/-wukong5.jpg?1690005170",
+   "plates/35-3.webp"
+  ]
+ ],
+ "Roaster": [
+  [
+   "thumbs/36-1.webp",
+   "龙隐洞天·望山坞",
+   "https://www.artstation.com/artwork/dyymkW",
+   "https://cdnb.artstation.com/p/assets/covers/images/092/848/549/large/roaster-roaster-04.jpg?1760825961",
+   "plates/36-1.webp"
+  ],
+  [
+   "thumbs/36-2.webp",
+   "Desert Ancient Temple",
+   "https://www.artstation.com/artwork/4N4bZL",
+   "https://cdnb.artstation.com/p/assets/covers/images/092/877/989/large/roaster-roaster-suolvetu01.jpg?1760933800",
+   "plates/36-2.webp"
+  ],
+  [
+   "thumbs/36-3.webp",
+   "Dark Ancient Ruins",
+   "https://www.artstation.com/artwork/rlVA8E",
+   "https://cdna.artstation.com/p/assets/covers/images/092/795/744/large/roaster-roaster-suolvetu01.jpg?1760648344",
+   "plates/36-3.webp"
+  ]
+ ],
+ "阮佳 · Ruan Jia": [
+  [
+   "thumbs/37-1.webp",
+   "Demon",
+   "https://www.artstation.com/artwork/Rqq0Ev",
+   "https://cdnb.artstation.com/p/assets/covers/images/103/515/053/large/ruan-jia-ruan-jia-4.jpg?1797336733",
+   "plates/37-1.webp"
+  ],
+  [
+   "thumbs/37-2.webp",
+   "Capital",
+   "https://www.artstation.com/artwork/rJglAE",
+   "https://cdnb.artstation.com/p/assets/covers/images/075/745/533/large/ruan-jia-ruan-jia-c341ce4f66ccebc6265e027ddbfa422a.jpg?1715315574",
+   "plates/37-2.webp"
+  ],
+  [
+   "thumbs/37-3.webp",
+   "Snow",
+   "https://www.artstation.com/artwork/JrO8bA",
+   "https://cdna.artstation.com/p/assets/images/images/083/175/852/large/ruan-jia-24.jpg?1735020167",
+   "plates/37-3.webp"
+  ]
+ ],
+ "黄光剑 · Huang Guangjian": [
+  [
+   "thumbs/38-1.webp",
+   "哪吒",
+   "https://www.artstation.com/artwork/eJEddG",
+   "https://cdna.artstation.com/p/assets/images/images/058/421/608/large/huang-guangjian-.jpg?1674122102",
+   "plates/38-1.webp"
+  ],
+  [
+   "thumbs/38-2.webp",
+   "樵夫",
+   "https://www.artstation.com/artwork/obJ4Kk",
+   "https://cdnb.artstation.com/p/assets/images/images/061/639/281/large/huang-guangjian-.jpg?1681290065",
+   "plates/38-2.webp"
+  ],
+  [
+   "thumbs/38-3.webp",
+   "红狼",
+   "https://www.artstation.com/artwork/kQL4l0",
+   "https://cdnb.artstation.com/p/assets/images/images/065/954/633/large/huang-guangjian-.jpg?1691652723",
+   "plates/38-3.webp"
+  ]
+ ],
+ "Shiwei Li": [
+  [
+   "thumbs/39-1.webp",
+   "Wukong",
+   "https://www.artstation.com/artwork/RPL2W",
+   "https://cdna.artstation.com/p/assets/images/images/012/228/324/large/shiwei-li-1-9-2.jpg?1533713238",
+   "plates/39-1.webp"
+  ],
+  [
+   "thumbs/39-2.webp",
+   "Bai gu",
+   "https://www.artstation.com/artwork/Qba44",
+   "https://cdna.artstation.com/p/assets/images/images/012/228/156/large/shiwei-li-.jpg?1533712311",
+   "plates/39-2.webp"
+  ],
+  [
+   "thumbs/39-3.webp",
+   "西游·主视觉",
+   "https://www.artstation.com/artwork/493Ko2",
+   "https://cdna.artstation.com/p/assets/images/images/066/249/760/large/shiwei-li-2.jpg?1692435892",
+   "plates/39-3.webp"
+  ]
+ ],
+ "shuxian zhang": [
+  [
+   "thumbs/40-1.webp",
+   "关羽",
+   "https://www.artstation.com/artwork/PXrwrL",
+   "https://cdna.artstation.com/p/assets/images/images/072/442/646/large/shuxian-zhang-.jpg?1707367727",
+   "plates/40-1.webp"
+  ],
+  [
+   "thumbs/40-2.webp",
+   "张飞",
+   "https://www.artstation.com/artwork/blwqwE",
+   "https://cdna.artstation.com/p/assets/images/images/072/442/672/large/shuxian-zhang-.jpg?1707367817",
+   "plates/40-2.webp"
+  ],
+  [
+   "thumbs/40-3.webp",
+   "财神",
+   "https://www.artstation.com/artwork/3935v2",
+   "https://cdna.artstation.com/p/assets/images/images/072/501/176/large/shuxian-zhang-asset.jpg?1707495922",
+   "plates/40-3.webp"
+  ]
+ ],
+ "GUWEIZ": [
+  [
+   "thumbs/41-1.webp",
+   "Bridge",
+   "https://www.artstation.com/artwork/QzQN3d",
+   "https://cdnb.artstation.com/p/assets/images/images/023/848/663/large/z-w-gu-dfa3pst.jpg?1580522165",
+   "plates/41-1.webp"
+  ],
+  [
+   "thumbs/41-2.webp",
+   "Canal",
+   "https://www.artstation.com/artwork/Vdz3XN",
+   "https://cdnb.artstation.com/p/assets/images/images/023/848/505/large/z-w-gu-canal.jpg?1580519745",
+   "plates/41-2.webp"
+  ],
+  [
+   "thumbs/41-3.webp",
+   "Spooky Forest",
+   "https://www.artstation.com/artwork/VdR53X",
+   "https://cdnb.artstation.com/p/assets/images/images/021/836/895/large/z-w-gu-gitar2c3pst.jpg?1573128507",
+   "plates/41-3.webp"
+  ]
+ ],
+ "Piotr Jabłoński": [
+  [
+   "thumbs/42-1.webp",
+   "Mage Dog and Two Devils",
+   "https://www.artstation.com/artwork/rJqzE2",
+   "https://cdnb.artstation.com/p/assets/images/images/076/191/263/large/piotr-jablonski-logo-2500high.jpg?1716393336",
+   "plates/42-1.webp"
+  ],
+  [
+   "thumbs/42-2.webp",
+   "Immortal Throne",
+   "https://www.artstation.com/artwork/Jv30Vv",
+   "https://cdna.artstation.com/p/assets/images/images/065/368/180/large/piotr-jablonski-immortal-throne.jpg?1690209663",
+   "plates/42-2.webp"
+  ],
+  [
+   "thumbs/42-3.webp",
+   "D4",
+   "https://www.artstation.com/artwork/lDaEg5",
+   "https://cdnb.artstation.com/p/assets/covers/images/066/432/639/large/piotr-jablonski-piotr-jablonski-elias-1s.jpg?1692883492",
+   "plates/42-3.webp"
+  ]
+ ],
+ "Jakub Różalski": [
+  [
+   "thumbs/43-1.webp",
+   "The Karga Clan",
+   "https://www.artstation.com/artwork/eRELE3",
+   "https://cdna.artstation.com/p/assets/images/images/099/275/648/large/jakub-rozalski-concept00-tatars-hunter-urus-clan-small.jpg?1779454292",
+   "plates/43-1.webp"
+  ],
+  [
+   "thumbs/43-2.webp",
+   "Grey Reaper",
+   "https://www.artstation.com/artwork/AZQqZN",
+   "https://cdna.artstation.com/p/assets/images/images/081/513/742/large/jakub-rozalski-dzierzba-srokosz-00small.jpg?1730466558",
+   "plates/43-2.webp"
+  ],
+  [
+   "thumbs/43-3.webp",
+   "Intruders",
+   "https://www.artstation.com/artwork/LRqqyk",
+   "https://cdna.artstation.com/p/assets/covers/images/076/076/488/large/jakub-rozalski-jakub-rozalski-outlanders-052024-small.jpg?1716190666",
+   "plates/43-3.webp"
+  ]
+ ],
+ "Bastien Lecouffe Deharme": [
+  [
+   "thumbs/44-1.webp",
+   "The Black Wizards",
+   "https://www.artstation.com/artwork/Omnx3y",
+   "https://cdnb.artstation.com/p/assets/images/images/057/078/755/large/bastien-lecouffe-deharme-black-wizards-web.jpg?1670787487",
+   "plates/44-1.webp"
+  ],
+  [
+   "thumbs/44-2.webp",
+   "Elric · Lost and Found",
+   "https://www.artstation.com/artwork/BX3zD9",
+   "https://cdnb.artstation.com/p/assets/covers/images/061/229/283/large/bastien-lecouffe-deharme-bastien-lecouffe-deharme-elric-blood-web-02.jpg?1680283026",
+   "plates/44-2.webp"
+  ],
+  [
+   "thumbs/44-3.webp",
+   "Everville",
+   "https://www.artstation.com/artwork/Zeb3dG",
+   "https://cdnb.artstation.com/p/assets/images/images/052/828/993/large/bastien-lecouffe-deharme-everville-tattooed-2022-web.jpg?1660762927",
+   "plates/44-3.webp"
+  ]
+ ],
+ "云山小雨工作室 · MistyMountainStudio": [
+  [
+   "thumbs/45-1.webp",
+   "树下",
+   "https://store.steampowered.com/app/1161170/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161170/ss_e7e6715d27bddd490b98ceaf5fd4a6ab60b35596.1920x1080.jpg?t=1744993074",
+   "plates/45-1.webp"
+  ],
+  [
+   "thumbs/45-2.webp",
+   "夜市",
+   "https://store.steampowered.com/app/1161170/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161170/ss_c097415a47da891efe14a46512e49a667e18bdef.1920x1080.jpg?t=1744993074",
+   "plates/45-2.webp"
+  ],
+  [
+   "thumbs/45-3.webp",
+   "雾林",
+   "https://store.steampowered.com/app/1161170/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1161170/ss_be73582daa847d1752b6778ceeb95874c0fea0bf.1920x1080.jpg?t=1744993074",
+   "plates/45-3.webp"
+  ]
+ ],
+ "北京荔枝文化 · Litchi Culture": [
+  [
+   "thumbs/46-1.webp",
+   "厅堂",
+   "https://store.steampowered.com/app/1051310/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1051310/ss_bbd3d47ddc900de9868c4f5ed9861686dc356768.1920x1080.jpg?t=1667556779",
+   "plates/46-1.webp"
+  ],
+  [
+   "thumbs/46-2.webp",
+   "窗光",
+   "https://store.steampowered.com/app/1051310/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1051310/ss_71669fb9b6a4c060391b207f102400fc29018cfd.1920x1080.jpg?t=1667556779",
+   "plates/46-2.webp"
+  ],
+  [
+   "thumbs/46-3.webp",
+   "唱机",
+   "https://store.steampowered.com/app/1051310/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1051310/ss_cb138815c74a846c57363cef3a798ebda21903a7.1920x1080.jpg?t=1667556779",
+   "plates/46-3.webp"
+  ]
+ ],
+ "拾英工作室": [
+  [
+   "thumbs/47-1.webp",
+   "三伏·街头",
+   "https://store.steampowered.com/app/1880330/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1880330/ss_fe0e84d3ed02e350ac2f64854e0efff9d8190578.1920x1080.jpg?t=1745230872",
+   "plates/47-1.webp"
+  ],
+  [
+   "thumbs/47-2.webp",
+   "三伏·室内",
+   "https://store.steampowered.com/app/1880330/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1880330/ss_9d55ea645fcfbc2f04cfeb3f17143fd03ee18131.1920x1080.jpg?t=1745230872",
+   "plates/47-2.webp"
+  ],
+  [
+   "thumbs/47-3.webp",
+   "烟火·夜门",
+   "https://store.steampowered.com/app/1288310/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1288310/ss_74643bb33e9cf380c7728f3cc0ceb4a6dac98eff.1920x1080.jpg?t=1751067221",
+   "plates/47-3.webp"
+  ]
+ ],
+ "Everstone Studio": [
+  [
+   "thumbs/48-1.webp",
+   "水面",
+   "https://store.steampowered.com/app/3564740/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/e17be0634853afcf964396a676685bc7ac0c66e1/ss_e17be0634853afcf964396a676685bc7ac0c66e1.1920x1080.jpg?t=1798207842",
+   "plates/48-1.webp"
+  ],
+  [
+   "thumbs/48-2.webp",
+   "夜市",
+   "https://store.steampowered.com/app/3564740/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/d93800481243abbdb900ef7a38f521a2d81efb0c/ss_d93800481243abbdb900ef7a38f521a2d81efb0c.1920x1080.jpg?t=1798207842",
+   "plates/48-2.webp"
+  ],
+  [
+   "thumbs/48-3.webp",
+   "竹影",
+   "https://store.steampowered.com/app/3564740/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/2258049656114078dd4e409da1c6e5e36bc17260/ss_2258049656114078dd4e409da1c6e5e36bc17260.1920x1080.jpg?t=1798207842",
+   "plates/48-3.webp"
+  ]
+ ],
+ "OMEGAMES STUDIO": [
+  [
+   "thumbs/49-1.webp",
+   "人物",
+   "https://store.steampowered.com/app/1746030/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746030/ss_fe8bc024b9505bce3ef4acfd6bc5b9e3e8d2dcb1.1920x1080.jpg?t=1785321441",
+   "plates/49-1.webp"
+  ],
+  [
+   "thumbs/49-2.webp",
+   "物件",
+   "https://store.steampowered.com/app/1746030/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746030/ss_0cf6dfd5d9c587f99942f3e76c13aab718987097.1920x1080.jpg?t=1785321441",
+   "plates/49-2.webp"
+  ],
+  [
+   "thumbs/49-3.webp",
+   "线索页",
+   "https://store.steampowered.com/app/1746030/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746030/ss_c5472b6e3e3dc97406b5fcfeb545c1c663392264.1920x1080.jpg?t=1785321441",
+   "plates/49-3.webp"
+  ]
+ ],
+ "灵煦工作室": [
+  [
+   "thumbs/50-1.webp",
+   "法器",
+   "https://store.steampowered.com/app/1939560/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1939560/ss_14dd8921c3705fd6a8862021bb5678bb769b3f9b.1920x1080.jpg?t=1768543450",
+   "plates/50-1.webp"
+  ],
+  [
+   "thumbs/50-2.webp",
+   "院落",
+   "https://store.steampowered.com/app/1939560/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1939560/ss_fff89c778ee41950404ef1ed382b54e71473110d.1920x1080.jpg?t=1768543450",
+   "plates/50-2.webp"
+  ],
+  [
+   "thumbs/50-3.webp",
+   "夜路",
+   "https://store.steampowered.com/app/1939560/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1939560/ss_97c8793bdf59dd19cac7762f1e6595d81f704613.1920x1080.jpg?t=1768543450",
+   "plates/50-3.webp"
+  ]
+ ],
+ "零创游戏": [
+  [
+   "thumbs/51-1.webp",
+   "灯下",
+   "https://store.steampowered.com/app/2593370/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593370/ss_f1ba762ccb2918909b05051891316f27ecbbb245.1920x1080.jpg?t=1796022068",
+   "plates/51-1.webp"
+  ],
+  [
+   "thumbs/51-2.webp",
+   "村落",
+   "https://store.steampowered.com/app/2593370/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593370/ss_ed526eb459bfca671ef185a52cf25d9c277d94ce.1920x1080.jpg?t=1796022068",
+   "plates/51-2.webp"
+  ],
+  [
+   "thumbs/51-3.webp",
+   "同行",
+   "https://store.steampowered.com/app/2593370/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593370/ss_83ab9db443e75c7b2f86f097f70b761a51a7f946.1920x1080.jpg?t=1796022068",
+   "plates/51-3.webp"
+  ]
+ ],
+ "The Swordman Studio": [
+  [
+   "thumbs/52-1.webp",
+   "山路",
+   "https://store.steampowered.com/app/1876890/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1876890/ss_77761e6f8ed0036ec60088a6cf980228e1b36f78.1920x1080.jpg?t=1774667199",
+   "plates/52-1.webp"
+  ],
+  [
+   "thumbs/52-2.webp",
+   "水岸",
+   "https://store.steampowered.com/app/1876890/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1876890/ss_0bf9a93af420a5f3e7fff77e89b907ccfa8c43bc.1920x1080.jpg?t=1774667199",
+   "plates/52-2.webp"
+  ],
+  [
+   "thumbs/52-3.webp",
+   "林间",
+   "https://store.steampowered.com/app/1876890/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1876890/ss_ad79cb643cd01d1d83a8cbab5909bb38a024002a.1920x1080.jpg?t=1774667199",
+   "plates/52-3.webp"
+  ]
+ ],
+ "FromSoftware": [
+  [
+   "thumbs/53-1.webp",
+   "只狼·对峙",
+   "https://store.steampowered.com/app/814380/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.1920x1080.jpg?t=1762888662",
+   "plates/53-1.webp"
+  ],
+  [
+   "thumbs/53-2.webp",
+   "只狼·交锋",
+   "https://store.steampowered.com/app/814380/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg?t=1762888662",
+   "plates/53-2.webp"
+  ],
+  [
+   "thumbs/53-3.webp",
+   "艾尔登法环·王城",
+   "https://store.steampowered.com/app/1245620/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_ef61b771ee6b269b1f0cb484233e07a0bfb5f81b.1920x1080.jpg?t=1790290043",
+   "plates/53-3.webp"
+  ]
+ ],
+ "光荣特库摩 · KOEI TECMO": [
+  [
+   "thumbs/54-1.webp",
+   "仁王 2·武士",
+   "https://store.steampowered.com/app/1325200/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325200/ss_c8ad5efb3acdb4099f77b8b611289e2aa00cd19c.1920x1080.jpg?t=1775540023",
+   "plates/54-1.webp"
+  ],
+  [
+   "thumbs/54-2.webp",
+   "仁王 2·妖怪",
+   "https://store.steampowered.com/app/1325200/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325200/ss_6335545598363d44156664e20f92aea3d5aaa0fb.1920x1080.jpg?t=1775540023",
+   "plates/54-2.webp"
+  ],
+  [
+   "thumbs/54-3.webp",
+   "卧龙·交锋",
+   "https://store.steampowered.com/app/1448440/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448440/ss_36a81a85d8f775a29d410d398c59686e81d0c303.1920x1080.jpg?t=1792378963",
+   "plates/54-3.webp"
+  ]
+ ],
+ "Ghostpie Studio": [
+  [
+   "thumbs/55-1.webp",
+   "室内",
+   "https://store.steampowered.com/app/1178490/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1178490/ss_f5d8eae635d250fd19e957c578e8ffbeaa37052b.1920x1080.jpg?t=1661250615",
+   "plates/55-1.webp"
+  ],
+  [
+   "thumbs/55-2.webp",
+   "暗巷",
+   "https://store.steampowered.com/app/1178490/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1178490/ss_f52da042b1e93ffd715bf239a83b77c10d0ad8ec.1920x1080.jpg?t=1661250615",
+   "plates/55-2.webp"
+  ],
+  [
+   "thumbs/55-3.webp",
+   "供台",
+   "https://store.steampowered.com/app/1178490/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1178490/ss_58f92c39b0de9adde21c50f4b538f9205af5781e.1920x1080.jpg?t=1661250615",
+   "plates/55-3.webp"
+  ]
+ ],
+ "Edelweiss": [
+  [
+   "thumbs/56-1.webp",
+   "丰收",
+   "https://store.steampowered.com/app/1356670/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356670/ss_9dcb902916e0b0244615b7e9224c93c0e667aa54.1920x1080.jpg?t=1751321976",
+   "plates/56-1.webp"
+  ],
+  [
+   "thumbs/56-2.webp",
+   "农具",
+   "https://store.steampowered.com/app/1356670/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356670/ss_1844cf9556baca366436195ade9a402d68b8fa27.1920x1080.jpg?t=1751321976",
+   "plates/56-2.webp"
+  ],
+  [
+   "thumbs/56-3.webp",
+   "劳作",
+   "https://store.steampowered.com/app/1356670/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1356670/ss_440f64d12554116d7514aff0a54b1b136e7184a1.1920x1080.jpg?t=1751321976",
+   "plates/56-3.webp"
+  ]
+ ],
+ "NEOWIZ": [
+  [
+   "thumbs/57-1.webp",
+   "钟面",
+   "https://store.steampowered.com/app/1627720/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/ss_cef0c2964b82e2b80ab0756da08f61c27d9fa33c.1920x1080.jpg?t=1794963244",
+   "plates/57-1.webp"
+  ],
+  [
+   "thumbs/57-2.webp",
+   "人偶",
+   "https://store.steampowered.com/app/1627720/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/ss_132a6579a7c2f3241e55ef9ce3eae798786168ad.1920x1080.jpg?t=1794963244",
+   "plates/57-2.webp"
+  ],
+  [
+   "thumbs/57-3.webp",
+   "街景",
+   "https://store.steampowered.com/app/1627720/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/ss_436fc8fb935dbdb2fb3d98e191633264ce5c94ce.1920x1080.jpg?t=1794963244",
+   "plates/57-3.webp"
+  ]
+ ],
+ "Cloak and Dagger Games": [
+  [
+   "thumbs/58-1.webp",
+   "荒原",
+   "https://store.steampowered.com/app/1182310/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182310/ss_1cbde44706c0f43e70dfa9470e7eae637a3997ce.1920x1080.jpg?t=1795026392",
+   "plates/58-1.webp"
+  ],
+  [
+   "thumbs/58-2.webp",
+   "暮色",
+   "https://store.steampowered.com/app/1182310/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182310/ss_831c707acda02342342596916de5c245b23cbf98.1920x1080.jpg?t=1795026392",
+   "plates/58-2.webp"
+  ],
+  [
+   "thumbs/58-3.webp",
+   "村屋",
+   "https://store.steampowered.com/app/1182310/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182310/ss_7e4d987aeae37f8cf823913b135499c610cb83b4.1920x1080.jpg?t=1795026392",
+   "plates/58-3.webp"
+  ]
+ ],
+ "Bloober Team": [
+  [
+   "thumbs/59-1.webp",
+   "雾中",
+   "https://store.steampowered.com/app/2124490/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/ss_1fdda21610fa23d0ce20b5c44fab8aebd509c5cb.1920x1080.jpg?t=1744248682",
+   "plates/59-1.webp"
+  ],
+  [
+   "thumbs/59-2.webp",
+   "街道",
+   "https://store.steampowered.com/app/2124490/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/ss_7ba4f2993853179e3049a7f56d7b690b892f33bf.1920x1080.jpg?t=1744248682",
+   "plates/59-2.webp"
+  ],
+  [
+   "thumbs/59-3.webp",
+   "室内",
+   "https://store.steampowered.com/app/2124490/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/ss_b400fbaacc414f558551594c046ec2a941260ad7.1920x1080.jpg?t=1744248682",
+   "plates/59-3.webp"
+  ]
+ ],
+ "Live Wire 与 Adglobe": [
+  [
+   "thumbs/60-1.webp",
+   "殿内",
+   "https://store.steampowered.com/app/1369630/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1369630/ss_1c2bf22139c82d0c46ccee075e1e71e08b88ab44.1920x1080.jpg?t=1798086634",
+   "plates/60-1.webp"
+  ],
+  [
+   "thumbs/60-2.webp",
+   "剪影",
+   "https://store.steampowered.com/app/1369630/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1369630/ss_0076f81d06eb547dbec80d06a3148c1c614f540b.1920x1080.jpg?t=1798086634",
+   "plates/60-2.webp"
+  ],
+  [
+   "thumbs/60-3.webp",
+   "烛火",
+   "https://store.steampowered.com/app/1369630/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1369630/ss_ae62391706e55f64eac21d81c9862e8f635662a8.1920x1080.jpg?t=1798086634",
+   "plates/60-3.webp"
+  ]
+ ],
+ "Asobo Studio": [
+  [
+   "thumbs/61-1.webp",
+   "林地",
+   "https://store.steampowered.com/app/752590/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/ss_a1025722ac0dce88a3e63e88a34352fb73a403db.1920x1080.jpg?t=1784712345",
+   "plates/61-1.webp"
+  ],
+  [
+   "thumbs/61-2.webp",
+   "夜路",
+   "https://store.steampowered.com/app/752590/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/ss_a8a06fa546620d6bd6e35809c9030c4ddf5c00f0.1920x1080.jpg?t=1784712345",
+   "plates/61-2.webp"
+  ],
+  [
+   "thumbs/61-3.webp",
+   "远村",
+   "https://store.steampowered.com/app/752590/",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/752590/ss_dc1d4b2aef9ee44b300229f47fff802dd075ffc9.1920x1080.jpg?t=1784712345",
+   "plates/61-3.webp"
   ]
  ]
 }
