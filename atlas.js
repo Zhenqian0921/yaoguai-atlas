@@ -10,12 +10,12 @@ const atlas = [
 ['於水','中国奇谭 / 小妖怪的夏天','动画导演','角色 志怪','跟着小猪妖干一天活。背上的鬃毛被拿来刷锅时，一个动物特征就把山里的上下级关系讲清了。','https://www.why.com.cn/wx/article/2023/01/03/16727312591142311517.html'],
 ['王怡新','黑神话：悟空 / 壁画','黑神话 · 绘画','造像 笔墨 场景','看访谈的壁画部分。把众人的脸缩到看不清，跟着人物朝向和衣纹走一遍，看看群像怎样把故事串起来。','https://caam.caa.edu.cn/info/1044/1264.htm'],
 ['满月猫','黑手道人 / 金甲犀','黑神话 · 模型','角色 器物','从模型转面观察多肢体如何接入躯干，再看金甲犀身上硬甲与软组织的交界。两种难题都藏在连接处。','https://fullmooncat.artstation.com/projects/nJE9B6','https://fullmooncat.artstation.com/projects/3EqGLm','看金甲犀'],
-['Joseph Liu','巫山猪妖 / 百眼魔君','黑神话 · 模型','角色 志怪','在角色模型集中从小妖看到首领。试着只看皮肤、毛发和布料的交界，比较人和兽各占了多少。','https://airoamer.artstation.com/albums/13882330','https://www.artstation.com/airoamer','作品集'],
+['Joseph Liu','四姐 / 巫山猪妖与百眼魔君','黑神话 · 模型','角色 志怪','从四姐的肖像与转面开始，再到模型集看小妖和首领。试着只看皮肤、毛发和布料的交界，比较人和兽各占了多少。','https://airoamer.artstation.com/albums/13882330','https://www.artstation.com/airoamer','作品集'],
 ['YuTian Li','MOJIN / Ancient Temple','环境制作','场景 器物','从走进荒寺的路线读场景。门口能看清什么，深处又藏起什么？适合与观音禅院的单件陈设稿对照。','https://yutianli.artstation.com/projects/Ze2NXZ'],
 ['Yao Bangyang','山海经 / 女娲','神话设定','角色 造像','以女娲为例看人身与异类身体的过渡。换掉冠饰以后，哪些体态依旧能传达神性？','https://yaobangyang.artstation.com/projects/L26B9w'],
 ['Chen Xing','狴犴 / Bi An','神兽设定','角色 器物','从拳套往回看手臂、肩和躯干。把狴犴设定为拳师后，武器怎样改变了神兽的站姿和身体比例？','https://www.artstation.com/artwork/eR5L2P'],
 ['林魂','雾山五行 / 创作访谈','动画导演','角色 笔墨','选一次妖兽出手前后的停顿，比较轮廓线的粗细与断续。笔势能让身体在真正动起来前就有了力道。','https://www.thepaper.cn/newsDetail_forward_9099912'],
-['寺田克也','西遊奇伝 大猿王','漫画','角色 笔墨','同一个取经故事，换成漫画的近距离观看。留意猿的口鼻、牙与手怎样挤进画框，兽性由此逼近读者。','https://ultra.shueisha.co.jp/manga/manga-900/'],
+['寺田克也','大猿王与 THIS AND THAT','漫画','角色 笔墨','同一个取经故事，换成漫画的近距离观看。留意猿的口鼻、牙与手怎样挤进画框，兽性由此逼近读者。','https://ultra.shueisha.co.jp/manga/manga-900/'],
 ['月冈芳年','和汉百物语','浮世绘','志怪 笔墨','从日本国立国会图书馆的图版任选一张，先看人望向哪里，再找怪异藏在哪里。两者之间常常留着一段空处。','https://www.ndl.go.jp/imagebank/theme/wakan100'],
 ['竹谷隆之','自在置物 / 雷神与风神','立体造型','造像 器物','把太鼓和风袋分别想成一块纯黑剪影。看道具怎样绕开关节，既标识神职，又给四肢留出活动余地。','https://kaiyodo.co.jp/items/kt-project/kyd-ktex06/','https://kaiyodo.co.jp/items/kt-project/kyd-ktex04/','看风神']
 ];
